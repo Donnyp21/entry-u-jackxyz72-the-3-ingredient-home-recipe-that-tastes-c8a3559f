@@ -3,9 +3,9 @@
 import os
 
 LINE = (
-    "Cabbage wedges, white miso, butter: char the cut sides hard "
-    "in a dry pan, then baste with miso butter until glossy "
-    "\u2014 tastes like a steakhouse side."
+    "Cabbage, white miso, butter: char wedges dry, cut-side down, "
+    "5 min; baste in 1 tbsp miso butter until glossy-lacquered "
+    "\u2014 smoky, salty-sweet, steakhouse-rich."
 )
 
 
