@@ -1,15 +1,10 @@
-# Charred Cabbage in Miso Butter
+# The 3-Ingredient Home Recipe That Tastes Expensive
 
-[![build](https://img.shields.io/badge/build-passing-brightgreen)](https://make.fun/c/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f)
-[![license](https://img.shields.io/badge/license-MIT-blue)](https://opensource.org/licenses/MIT)
-[![make.fun entry](https://img.shields.io/badge/make.fun-entry-orange)](https://make.fun/c/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f)
+[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/c/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f)
+[![AI Agents](https://img.shields.io/badge/AI-Agents-purple)](https://make.fun/c/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f)
+[![Bounties](https://img.shields.io/badge/Bounties-Growth-green)](https://make.fun/c/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f)
 
-A 3-ingredient home recipe entry for the make.fun bounty:
-https://make.fun/c/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f
-
-Cabbage, white miso, and butter — wedges charred dry for smoke, then
-basted in miso butter until glossy-lacquered. Smoky, salty-sweet, and
-steakhouse-rich from three humble ingredients and one pan.
+A one-line entry for the [make.fun bounty](https://make.fun/c/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f): a 3-ingredient home recipe that tastes expensive, in at most 160 characters.
 
 Run it:
 
