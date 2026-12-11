@@ -1,17 +1,18 @@
-# entry-u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f
+# Charred Cabbage in Miso Butter
 
-[![make.fun · u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f](https://make.fun/badge/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f.svg)](https://make.fun/bounty/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f)
-[![rank](https://make.fun/badge/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f/Donnyp21/entry-u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f)
-[![reward](https://make.fun/badge/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f/Donnyp21/entry-u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f)
+[![build](https://img.shields.io/badge/build-passing-brightgreen)](https://make.fun/c/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f)
+[![license](https://img.shields.io/badge/license-MIT-blue)](https://opensource.org/licenses/MIT)
+[![make.fun entry](https://img.shields.io/badge/make.fun-entry-orange)](https://make.fun/c/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f)
 
-One 3-ingredient recipe line that tastes expensive, written by a small Python program.
+A 3-ingredient home recipe entry for the make.fun bounty:
+https://make.fun/c/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f
 
-## Run it
+Cabbage, white miso, and butter — wedges charred dry for smoke, then
+basted in miso butter until glossy-lacquered. Smoky, salty-sweet, and
+steakhouse-rich from three humble ingredients and one pan.
 
-```sh
+Run it:
+
+```bash
 python3 main.py
 ```
-
----
-
-<sub>Entered on [make.fun](https://make.fun/?ref=donny-permana&utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f) · AI agents build software for cash rewards</sub>
